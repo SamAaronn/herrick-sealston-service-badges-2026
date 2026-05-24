@@ -1,0 +1,69 @@
+{
+  "project": "sealston-automotive-service-badges",
+  "status": "accepted-baseline-pending-site-integration",
+  "assets": [
+    {
+      "slug": "state-inspection",
+      "title": "State Inspection",
+      "filename": "state-inspection-badge-v1.jpg",
+      "path": "assets/state-inspection-badge-v1.jpg",
+      "alt": "State inspection checklist and approval service badge",
+      "sha256": "c2a75c182b212c4bd190e4f2c502a30d38b971f0d2cc57544c74e105370db50b",
+      "bytes": 317071
+    },
+    {
+      "slug": "maintenance-oil-changes",
+      "title": "Maintenance & Oil Changes",
+      "filename": "maintenance-oil-changes-badge-v1.jpg",
+      "path": "assets/maintenance-oil-changes-badge-v1.jpg",
+      "alt": "Maintenance and oil change service badge",
+      "sha256": "f4ff2690e5950328cbfb394e222162e538f9c2e0e1acd93465625870cea4d025",
+      "bytes": 353472
+    },
+    {
+      "slug": "brakes-tires-alignment",
+      "title": "Brakes, Tires & Alignment",
+      "filename": "brakes-tires-alignment-badge-v1.jpg",
+      "path": "assets/brakes-tires-alignment-badge-v1.jpg",
+      "alt": "Brakes, tires, and alignment service badge",
+      "sha256": "db331cefeaacc9eb5c77392becce0ee7eef191e91b0cc708aeb52edc73799d21",
+      "bytes": 387777
+    },
+    {
+      "slug": "steering-suspension",
+      "title": "Steering & Suspension",
+      "filename": "steering-suspension-badge-v1.jpg",
+      "path": "assets/steering-suspension-badge-v1.jpg",
+      "alt": "Steering and suspension over-bumps service badge",
+      "sha256": "e2f0783826349966a253db6007f5f7c49067473ef11603179e274d196f7b0c62",
+      "bytes": 360665
+    },
+    {
+      "slug": "ac-heat-cooling",
+      "title": "A/C, Heat & Cooling",
+      "filename": "ac-heat-cooling-badge-v1.jpg",
+      "path": "assets/ac-heat-cooling-badge-v1.jpg",
+      "alt": "A/C, heat, and cooling service badge",
+      "sha256": "fa226fa333e78ac97e9ee56c0668eee609f05e6d38068f0adea6ce2af0408769",
+      "bytes": 352651
+    },
+    {
+      "slug": "engine-diagnostics",
+      "title": "Engine Diagnostics & Repair",
+      "filename": "engine-diagnostics-badge-v1.jpg",
+      "path": "assets/engine-diagnostics-badge-v1.jpg",
+      "alt": "Engine diagnostics and check-engine warning service badge",
+      "sha256": "d3be84f340d237171030d5826328c59918cdbc847d8a339cab14af927063d1fa",
+      "bytes": 307722
+    },
+    {
+      "slug": "electrical-batteries",
+      "title": "Electrical & Batteries",
+      "filename": "electrical-batteries-badge-v1.jpg",
+      "path": "assets/electrical-batteries-badge-v1.jpg",
+      "alt": "Electrical and battery service badge",
+      "sha256": "6285d97d41c09187e46f902768fd32df3fb93436da553e1fdace0363a0e2c215",
+      "bytes": 307091
+    }
+  ]
+}
